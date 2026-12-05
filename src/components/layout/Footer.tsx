@@ -28,7 +28,7 @@ export const Footer: React.FC = () => {
             </div>
             <p className="text-sm text-[#EEE5F5]/80 leading-relaxed max-w-sm">
               Every Creation Has a Story. Every Creator Deserves a Stage. Shop handmade, celebrate
-              individuality, and empower independent women and LGBTQ+ artisans.
+              individuality, and empower independent women artisans.
             </p>
 
             <form onSubmit={handleSubscribe} className="space-y-2.5 pt-2" noValidate>
